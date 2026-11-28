@@ -10,12 +10,13 @@ body>div>img {
     height: auto;
 }
 
-
 button {
+    position: fixed;
+    bottom: 350px;
     display: block;
     justify-self: center;
-    width: 10%;
-    height: 5%;
+    width: 10vw;
+    height: 5vh;
     background-color: black;
 
     color: #069bff;
