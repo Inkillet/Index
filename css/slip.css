@@ -1,0 +1,54 @@
+body {
+    background-color: black;
+}
+
+body>div>img {
+    margin-top: 30px;
+    display: block;
+    justify-self: center;
+    width: 275px;
+    height: auto;
+}
+
+
+button {
+    display: block;
+    justify-self: center;
+    width: 10%;
+    height: 5%;
+    background-color: black;
+
+    color: #069bff;
+    text-shadow:
+        0 0 7px #fff,
+        0 0 10px #fff,
+        0 0 21px #fff,
+        0 0 42px #04D9FF,
+        0 0 82px #04D9FF,
+        0 0 92px #04D9FF,
+        0 0 102px #04D9FF,
+}
+
+#paperSlip{
+    display: block;
+    justify-self: center;
+    font-family: "Bitcount Single", sans-serif;
+    color: antiquewhite;
+    font-size: 2em;
+    margin: 40;
+}
+
+.prescript{
+    color: #069bff;
+    text-shadow:
+        0 0 7px #fff,
+        0 0 10px #fff,
+        0 0 21px #fff,
+        0 0 42px #04D9FF,
+        0 0 82px #04D9FF,
+        0 0 92px #04D9FF,
+        0 0 102px #04D9FF,
+}
+.show{
+    display: none;
+}
