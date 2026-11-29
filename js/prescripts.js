@@ -2,6 +2,8 @@ const button = document.querySelector("#drawPrescript");
 
 const msg = document.querySelector("#paperSlip");
 
+const audio = new Audio("audio/Prescript_Sound.mp3");
+
 button.addEventListener("click", () => {
 
     // button.textContent = button.textContent === "Draw Prescript"? "Acknowledge Prescript" : "Draw Prescript"; fast if statement  if? true: false 
@@ -21,16 +23,20 @@ button.addEventListener("click", () => {
 function clean() {
     msg.textContent = "";
 }
+
 function newPrescriptDisplay() {
     const prescriptGiven = prescriptOptions();
     // msg.className = "prescriptText";
     typeText(msg, prescriptGiven, 75);
+    audio.play();
 }
 
 function typeText(elementId, text, speed) {
     const element = document.getElementById("paperSlip");
-    let i = 0;
 
+    let i = 0;
+    
+    audio.volume = 0.8;
     function type() {
         if (i < text.length) {
             element.textContent += text.charAt(i);

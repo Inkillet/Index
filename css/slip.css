@@ -11,12 +11,9 @@ body>div>img {
 }
 
 button {
-    position: fixed;
-    bottom: 350px;
-    display: block;
-    justify-self: center;
-    width: 10vw;
-    height: 5vh;
+    width: auto;
+    height: auto;
+    padding: 8px 12px;
     background-color: black;
 
     color: #069bff;
@@ -29,7 +26,17 @@ button {
         0 0 92px #04D9FF,
         0 0 102px #04D9FF,
 }
+section{
+    position: fixed;
+    bottom: 40%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+section > button {
+    display: block;
+    justify-self: center;
 
+}
 #paperSlip{
     display: block;
     justify-self: center;
@@ -38,7 +45,6 @@ button {
     font-size: 2em;
     margin: 40;
 }
-
 .prescript{
     color: #069bff;
     text-shadow:
@@ -52,4 +58,12 @@ button {
 }
 .show{
     display: none;
+}
+
+@media (max-width: 480px){
+    button{
+        display: flex;
+        position: relative;
+
+    }
 }
