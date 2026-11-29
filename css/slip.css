@@ -1,6 +1,5 @@
 body {
-
-    background-image: url("../images/the_weaver_room.png");
+    background-color: #000;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -31,37 +30,38 @@ button {
         0 0 92px #04D9FF,
         0 0 102px #04D9FF,
 }
-section{
+
+section {
     position: fixed;
     bottom: 32%;
     left: 50%;
     transform: translateX(-50%);
 }
-section > button {
+
+section>button {
     display: block;
     justify-self: center;
 
 }
 
-#paperSlip{
+#begin {
+    width: 100vh;
+    height: auto;
+    border: none;
+}
+
+#paperSlip {
     display: block;
     justify-self: center;
     font-family: "Bitcount Single", sans-serif;
     color: #000;
     font-size: 2em;
     margin: 40;
-
-    /* text-shadow: -1px -1px 0 #6BC2FF, 1px -1px 0 #6BC2FF, -1px 1px 0 #6BC2FF, 1px 1px 0 #6BC2FF; */
-
     text-shadow: -1px -1px 0 #009AE3, 1px -1px 0 #009AE3, -1px 1px 0 #009AE3, 1px 1px 0 #009AE3;
 
-    /* text-shadow: -1px -1px 0 #0089D9 , 1px -1px 0 #0089D9 , -1px 1px 0 #0089D9 , 1px 1px 0 #0089D9 ; */
-
-    /* text-shadow: -1px -1px 0 #4bb6ff , 1px -1px 0 #4bb6ff, -1px 1px 0 #4bb6ff, 1px 1px 0 #4bb6ff ; */
-    
 }
 
-.prescript{
+.prescript {
     color: #069bff;
     text-shadow:
         0 0 7px #fff,
@@ -72,12 +72,13 @@ section > button {
         0 0 92px #04D9FF,
         0 0 102px #04D9FF,
 }
-.show{
+
+.hide {
     display: none;
 }
 
-@media (max-width: 480px){
-    button{
+@media (max-width: 480px) {
+    button {
         display: flex;
         position: relative;
 

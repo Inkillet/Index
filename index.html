@@ -15,21 +15,27 @@
         rel="stylesheet">
 </head>
 
-<body>
+<body id="defaultBackImg">
     <div>
-        <img src="images/The_Index_Logo.png" alt="The Index Logo" class="logo">
+        <img id="index" src="images/The_Index_Logo.png" alt="The Index Logo" class="logo, hide">
     </div>
 
     <div>
-        <p id="paperSlip" class="show"></p>
+        <p id="paperSlip" class="hide"></p>
     </div>
     <section>
-        <button id="drawPrescript">Draw Prescript</button>
+        <button id="drawPrescript" class="hide">Draw Prescript</button>
     </section>
+
+    <div>
+        <button id="begin">Enter</button>
+    </div>
     <script src="js/list.js"></script>
     <script src="js/prescripts.js"></script>
-  
 
+    <!-- <audio controls autoplay loop>
+        <source src="audio/Index_theme.mp3" type="audio/mpeg">
+    </audio> -->
 
 </body>
 
