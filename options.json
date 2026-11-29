@@ -1,0 +1,23 @@
+[
+
+    {
+        "id": 1,
+        "text": "Greatsword", 
+        "audio": "audio/Index_theme.mp3"
+    }, 
+    {   
+        "id": 2,
+        "text": "Long Sword", 
+        "audio": "audio/Index_theme.mp3"
+    }, 
+     {
+        "id": 3,
+        "text": "Sword and Shield", 
+        "audio": "audio/Index_theme.mp3"
+    }, 
+     {
+        "id": 4,
+        "text": "Dual Blades",
+        "audio": "audio/Index_theme.mp3"
+    }
+]
