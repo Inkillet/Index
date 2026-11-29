@@ -29,6 +29,7 @@ function newPrescriptDisplay() {
     // msg.className = "prescriptText";
     typeText(msg, prescriptGiven, 75);
     audio.play();
+    audio.volume = 0.5;
 }
 
 function typeText(elementId, text, speed) {
