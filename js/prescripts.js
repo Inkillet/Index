@@ -7,6 +7,7 @@ const startBtn = document.querySelector("#begin");
 const button = document.querySelector("#drawPrescript");
 const msg = document.querySelector("#paperSlip");
 const image = document.querySelector("#index");
+const prescriptGif = document.querySelector("#prescriptGif");
 
 const prescriptAudio = new Audio("audio/Prescript_Sound.mp3");
 const backgroundAudio = new Audio("audio/Index_theme.mp3");
@@ -74,6 +75,9 @@ function clean() {
     clearTimeout(typingTimeout);
     typingTimeout = null;
     msg.textContent = "";
+    prescriptGif.classList.add("hide");
+    prescriptGif.removeAttribute("src");
+
 }
 
 // STOP PRESCRIPT AUDIO
@@ -101,6 +105,15 @@ async function newPrescriptDisplay() {
         await prescriptAudio.play();
     } catch (error) {
         console.error("Prescript audio error:", error);
+    }
+
+    if (chosenPrescript.gif){
+        prescriptGif.src = chosenPrescript.gif;
+        prescriptGif.classList.remove("hide");
+    }
+    else{
+        prescriptGif.src = "";
+        prescriptGif.classList.add("hide");
     }
 }
 

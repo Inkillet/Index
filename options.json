@@ -1,20 +1,203 @@
 [
-
     {
         "id": 1,
-        "text": "Greatsword"
-    }, 
-    {   
+        "text": "While wielding an oversized blade eliminate a creature you have not killed."
+    },
+    {
         "id": 2,
-        "text": "Long Sword"
-    }, 
-     {
+        "text": "With a Great sword in hand, land a blow that severs life on your target monster, and allied index member acquiring the kill is acceptable."
+    },
+    {
         "id": 3,
-        "text": "Sword and Shield"
-
-    }, 
-     {
+        "text": "Use a colossal weapon to slash and slice through a monsters body."
+    },
+    {
         "id": 4,
-        "text": "Dual Blades"
+        "text": "On your next hunt, Demolish your target, wield only a heavy blade for this task."
+    },
+    {
+        "id": 5,
+        "text": "Before disembarking on your next targeted hunt, equip yourself with a weapon designed to land slow but devastating cuts."
+    },
+    {
+        "id": 6,
+        "text": "Slice through a monster multiple times with a quick blade that holds long reach, wield it with both hands."
+    },
+    {
+        "id": 7,
+        "text": "Ensure your target monster's defeat, perform the hunt with a Long sword."
+    },
+    {
+        "id": 8,
+        "text": "Eliminate the target monster on your next hunt bearing a blade of extended reach but does not sacrifice speed."
+    },
+    {
+        "id": 9,
+        "text": "Beginning your next hunt, take only one weapon with you. Ensure it can slice well still keeping a long range."
+    },
+    {
+        "id": 10,
+        "text": "Bring death to the targeted monster on your next hunt, perform the execution with a two handed blade suited best for swift longer ranged attacks."
+    },
+    {
+        "id": 11,
+        "text": "Prepare yourself for your next hunt by bringing a light weapon that allows you to protect yourself from danger."
+    },
+    {
+        "id": 12,
+        "text": "Starting your next hunt, dispose of the targeted monster, do so with a Sword and Shield."
+    },
+    {
+        "id": 13,
+        "text": "Slash and slice away at a monster on your next hunt, ensure you can consume items without stowing your gear."
+    },
+    {
+        "id": 14,
+        "text": "Holding a weapon in one hand slice at a monster, place a defensive tool in your other hand."
+    },
+    {
+        "id": 15,
+        "text": "Before staring your next hunt, prepare yourself a weapon that holds a constant balance in combat. Use only this weapon."
+    },
+    {
+        "id": 16,
+        "text": "Holding two weapons land repeated slashes into the flesh of a monster."
+    },
+    {
+        "id": 17,
+        "text": "Eliminate the next monster you are sent to hunt, perform this task with the Dual blades."
+    },
+    {
+        "id": 18,
+        "text": "Bearing a blade in each hand lead a hunt against a monster you have not defeated."
+    },
+    {
+        "id": 19,
+        "text": "Perform an early execution on the life of a monster, do so with two swift daggers."
+    },
+    {
+        "id": 20,
+        "text": "Bleed a creature dry with a thousand cuts, revel in its flesh as you carve it to pieces."
+    },
+    {
+        "id": 21,
+        "text": "Crush a monsters skull with a heavy blunt strike on your next hunt."
+    },
+    {
+        "id": 22,
+        "text": "Shatter the bones of a creature twice your size, perform this task on your next expidition."
+    },
+    {
+        "id": 23,
+        "text": "Wielding a Hammer demolish more then just the spirit of the monster targeted on your hunt."
+    },
+    {
+        "id": 24,
+        "text": "Decimate a monster with heavy strikes, ensure the creature has no chance of continuing life."
+    },
+    {
+        "id": 25,
+        "text": "Stun a monster with heavy hits. Perform the task so your allied proxy may easily eliminate the monster."
+    },
+    {
+        "id": 26,
+        "text": "Perform melodies that empower your allied proxies. ensure their protection."
+    },
+    {
+        "id": 27,
+        "text": "Let the songs of the Hunting Horn perform as you down the target of your next hunt."
+    },
+    {
+        "id": 28,
+        "text": "Before the next hunt you are assigned equip yourself with a weapon designed to crush your enemies and uplift your allies."
+    },
+    {
+        "id": 29,
+        "text": "Benefit your allies with a heavy striking weapon, follow this prescript for your next hunt."
+    },
+    {
+        "id": 30,
+        "text": "Let your allied proxies take the lead, ensure they can handle what the target of your hunt will bring using the tools of your weapon."
+    },
+    {
+        "id": 31,
+        "text": "With a powerful defensive weapon, pierce the body of a monster aiming for the vital organs."
+    },
+    {
+        "id": 32,
+        "text": "Protect yourself and your allied proxy, protect them with a weapon designed to pierce and stab at their creatures."
+    },
+    {
+        "id": 33,
+        "text": "Before you commence your next hunt, bring a weapon fit for a near impenetrable defence."
+    },
+    {
+        "id": 34,
+        "text": "With a Lance in hand defend yourself and allies from the monsters targeted in your next hunt."
+    },
+    {
+        "id": 35,
+        "text": "Hold a large shield in one hand, pair it with a weapon designed to puncture."
+    },
+    {
+        "id": 36,
+        "text": "Sever through flesh with a two handed weapon, then transform your weapon to cleave through bone."
+    },
+    {
+        "id": 38,
+        "text": "Bring the Switch Axe for your next hunt. use this weapon to assuredly demolish your target."
+    },
+    {
+        "id": 39,
+        "text": "Holding a large transformable blade slice, chop and cleave clean through the target of your hunt."
+    },
+    {
+        "id": 40,
+        "text": "To prepare for your next hunt have the smith make you a heavy two handed weapon that may take the form of two."
+    },
+    {
+        "id": 41,
+        "text": "Show no mercy on your next hunt, carve through a monster with an powerful axe, once ready swap its form to slice clean through."
+    },
+    {
+        "id": 42,
+        "text": "Hold a large shield in one hand, pair it with a weapon capable of stabbing and launching explosive shells."
+    },
+    {
+        "id": 43,
+        "text": "Carry a heavy shield. Wield it with an explosive weapon."
+    },
+    {
+        "id": 44,
+        "text": "While Wielding a Gunlance Pierce then Detonate a monster multiple times."
+    },
+    {
+        "id": 45,
+        "text": "For your next hunt fire a blast of flames and protect yourself from any retaliation."
+    },
+    {
+        "id": 46,
+        "text": "Commencing from your next hunt Stab, Pierce, Explode the target multiple times, do not compromise defense for this."
+    },
+    {
+        "id": 47,
+        "text": "Commencing your next hunt, Carry a weapon that holds a balance between offense and defense with the capability to transform for more offense."
+    },
+    {
+        "id": 48,
+        "text": "Start your next hunt Bringing only the Charge blade as your weapon."
+    },
+    {
+        "id": 49,
+        "text": "Slash through a monster multiple times. once all Phials are ready unleash a devastating blow."
+    },
+    {
+        "id": 50,
+        "text": "Begin the hunt carrying a blade and shield. once prepared combine the weapons together and unleash a powerful hit."
+    },
+    {
+        "id": 51,
+        "text": "Store charge into your blade and guard, once fully stocked launch the attack into the monster on your next hunt."
     }
+    
 ]

@@ -1,67 +1,99 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
     background-color: #000;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+    background-attachment: fixed;
 
+    margin: 0;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
+
 
 body>div>img {
-    margin-top: 25px;
+    position: fixed;
     display: block;
-    justify-self: center;
     width: 250px;
+    max-width: 80vw;
     height: auto;
+    margin: 25px auto;
 }
 
+/* BUTTONS */
 button {
     width: auto;
     height: auto;
     padding: 8px 12px;
-    background-color: black;
 
+    background-color: black;
     color: #069bff;
-    text-shadow:
-        0 0 7px #fff,
-        0 0 10px #fff,
-        0 0 21px #fff,
-        0 0 42px #04D9FF,
-        0 0 82px #04D9FF,
-        0 0 92px #04D9FF,
-        0 0 102px #04D9FF,
+
 }
 
+/* MAIN SECTION */
 section {
     position: fixed;
-    bottom: 32%;
+    bottom: 40%;
     left: 50%;
     transform: translateX(-50%);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: 90%;
+    max-width: 700px;
+    gap: 15px;
 }
+
 
 section>button {
     display: block;
-    justify-self: center;
-
+    margin: 0 auto;
 }
+
 
 #begin {
-   justify-self: center;
-   /* border: none; */
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
 }
 
+/* PRESCRIPT TEXT */
 #paperSlip {
-    display: block;
-    justify-self: center;
+    display: inline;
+    width: 100%;
+    text-align: center;
+
     font-family: "Bitcount Single", sans-serif;
     color: #000;
     font-size: 2em;
-    margin: 40;
-    text-shadow: -1px -1px 0 #009AE3, 1px -1px 0 #009AE3, -1px 1px 0 #009AE3, 1px 1px 0 #009AE3;
 
+    margin: 0;
+    overflow-wrap: break-word;
+
+    text-shadow:
+        -1px -1px 0 #009AE3,
+        1px -1px 0 #009AE3,
+        -1px 1px 0 #009AE3,
+        1px 1px 0 #009AE3;
 }
+
 
 .prescript {
     color: #069bff;
+
     text-shadow:
         0 0 7px #fff,
         0 0 10px #fff,
@@ -69,17 +101,54 @@ section>button {
         0 0 42px #04D9FF,
         0 0 82px #04D9FF,
         0 0 92px #04D9FF,
-        0 0 102px #04D9FF,
+        0 0 102px #04D9FF;
+}
+
+/* GIF */
+#prescriptGif {
+    display: block;
+    position: fixed;
+    bottom: 10%;
+    left: 50%;
+    transform: translate(-50%, -20%);
+    max-width: 100%;
+    max-height: 200px;
+    margin: 10px auto;
+    object-fit: contain;
+}
+
+#index {
+    display: block;
+    width: 250px;
+    max-width: 80vw;
+    height: auto;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: 25px;
 }
 
 .hide {
-    display: none;
+    display: none !important;
 }
 
-@media (max-width: 480px) {
-    button {
-        display: flex;
-        position: relative;
 
+@media (max-width: 480px) {
+
+    section {
+        width: 90%;
+        bottom: 20%;
+    }
+
+    #paperSlip {
+        font-size: 1.4em;
+    }
+
+    body>div>img {
+        width: 180px;
+    }
+
+    button {
+        font-size: 0.9em;
     }
 }
