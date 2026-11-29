@@ -28,7 +28,7 @@ button.addEventListener("click", () => {
 
         //  MAKE COOL BUTTON
 startBtn.addEventListener("click", () =>{
-    const backgroundAudio = new Audio("audio/Index_Theme.mp3");
+    const backgroundAudio = new Audio("audio/Index_theme.mp3");
 
     msg.classList.remove("hide");
     button.classList.remove("hide");

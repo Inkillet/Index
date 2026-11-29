@@ -45,9 +45,8 @@ section>button {
 }
 
 #begin {
-    width: 100vh;
-    height: auto;
-    border: none;
+   justify-self: center;
+   /* border: none; */
 }
 
 #paperSlip {
