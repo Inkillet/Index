@@ -142,11 +142,11 @@ section>button {
 }
 
 
-@media (max-width: 480px) {
+@media (max-width: 1000px) {
 
     section {
         width: 90%;
-        bottom: 20%;
+        bottom: 30vh;
     }
 
     #paperSlip {
