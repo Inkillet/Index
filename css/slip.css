@@ -41,7 +41,7 @@ button {
 /* MAIN SECTION */
 section {
     position: fixed;
-    bottom: 40%;
+    bottom: 39%;
     left: 50%;
     transform: translateX(-50%);
 
@@ -91,15 +91,7 @@ section>button {
         -1px 1px 0 #009AE3,
         1px 1px 0 #009AE3;
 }
-#ruina{
-    position: fixed;
-    display: block;
-    width: 40px;
-    max-width: 80vw;
-    height: auto;
-    right: 49vw;
-    margin: 5px auto;
-}
+
 .prescript {
     color: #069bff;
 
@@ -125,16 +117,29 @@ section>button {
     margin: 10px auto;
     object-fit: contain;
 }
-
-#index {
-    display: block;
+#pictures{    
+    display: flex;
     width: 250px;
     max-width: 80vw;
     height: auto;
     position: relative;
-    left: 50%;
+    left: 50.5%;
     transform: translateX(-50%);
-    margin-top: 25px;
+    margin-top: 20px;
+}
+#ruina{
+    position: fixed;
+    justify-content: center;
+    width: 40px;
+    max-width: 80vw;
+    height: auto;
+    left: 50%;
+    transform: translateX(-60%);
+    z-index: 1;
+
+}
+#index {
+    z-index: 2;
 }
 
 .hide {
