@@ -90,7 +90,15 @@ section>button {
         1px 1px 0 #009AE3;
 }
 
-
+#ruina{
+    position: fixed;
+    display: block;
+    width: 40px;
+    max-width: 80vw;
+    height: auto;
+    right: 49vw;
+    margin: 5px auto;
+}
 .prescript {
     color: #069bff;
 

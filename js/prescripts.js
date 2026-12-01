@@ -7,6 +7,7 @@ const startBtn = document.querySelector("#begin");
 const button = document.querySelector("#drawPrescript");
 const msg = document.querySelector("#paperSlip");
 const image = document.querySelector("#index");
+const ruina = document.querySelector("#ruina");
 const prescriptGif = document.querySelector("#prescriptGif");
 
 const prescriptAudio = new Audio("audio/Prescript_Sound.mp3");
@@ -47,6 +48,7 @@ startBtn.addEventListener("click", async () => {
     msg.classList.remove("hide");
     button.classList.remove("hide");
     image.classList.remove("hide");
+    nintendoSwitch();
 
     document.body.style.backgroundImage =
         "url('images/the_weaver_room.png')";
@@ -151,6 +153,16 @@ function typeText(targetElement, text, speed) {
     }
 
     type();
+}
+function nintendoSwitch(){
+    const min = 1;
+    const max = 20;
+
+    const hehe = Math.floor(Math.random() * (max - min) + min);
+
+    if (hehe === 7){
+        ruina.classList.remove("hide");
+    }
 }
 
 // INITIALIZE

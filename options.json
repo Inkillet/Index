@@ -198,6 +198,106 @@
     {
         "id": 51,
         "text": "Store charge into your blade and guard, once fully stocked launch the attack into the monster on your next hunt."
+    },{
+        "id": 52,
+        "text": "Carry a bladed pole, use it to unleash quick and numerous cuts to your enemies from all directions."
+    },
+    {
+        "id": 53,
+        "text": "Tear apart the body of a monster, perform the task wielding a weapon suited for aerial combat."
+    },
+    {
+        "id": 54,
+        "text": "Carry the Insect Glaive. with the weapon in hand carve through a monster from above."
+    },
+    {
+        "id": 55,
+        "text": "Before you begin your next hunt, Assemble a long bladed weapon. wielding it with swift strikes and increased vertical mobility."
+    },
+    {
+        "id": 56,
+        "text": "On your following hunt, dance around your target, maneuver through both air and ground to deliver a multitude of cuts."
+    },
+    {
+        "id": 57,
+        "text": "Holding a light weight weapon fire a varying assortment of round to exploit the target's vulnerabilities."
+    },
+    {
+        "id": 58,
+        "text": "Fight from range with a Light Bowgun, use it to eliminate the target of your hunt."
+    },
+    {
+        "id": 59,
+        "text": "Fire away at the monster of the hunt, maintain your mobility as you fire your rounds."
+    },
+    {
+        "id": 60,
+        "text": "Begin your next hut while carrying a lightweight weapon suited for ranged combat that can fire a varied amount of rounds."
+    },
+    {
+        "id": 61,
+        "text": "Carry a light weapon for your next hunt, fight from a long range and take down bring ammunition suited for your target."
+    },
+    {
+        "id": 62,
+        "text": "Carry a heavy weight weapon onto your next hunt, use it to keep a long range from your target and fire high powered rounds."
+    },
+    {
+        "id": 63,
+        "text": "Assemble a Heavy Bowgun as preparation for your next hunt, use it to demolish the targeted monster."
+    },
+    {
+        "id": 64,
+        "text": "Defeat your target from long range, ensure your weapon is capable of defense even at long distances."
+    },
+    {
+        "id": 65,
+        "text": "Bore through the flesh of a monster, carry a heavy weapon that can fire multiple types of rounds."
+    },
+    {
+        "id": 66,
+        "text": "Carry a heavy weapon capable of launching rounds to decimate the targeted monster from a long range."
+    },
+    {
+        "id": 67,
+        "text": "With an agile weapon held with both hands, launch arrows to pierce through your targets flesh."
+    },
+    {
+        "id": 68,
+        "text": "Begin your next hunt equipped with a Bow, use it to launch arrows at the target of your hunt with high mobility."
+    },
+    {
+        "id": 69,
+        "text": "Dash around the Field of your next hunt, periodically launching projectiles at your target."
+    },
+    {
+        "id": 70,
+        "text": "Use your full strength to fire a powerful shot to pierce your enemy."
+    },
+    {
+        "id": 71,
+        "text": "Your arrow shall find its mark."
+    },
+    {
+        "id": 72,
+        "text": "[Directed Prescript - J.D.] - Maintain a calm demeanor to embolden your allies. any time you get angry or swear step away. if there is another monster on field to attack change targets and land a single hit on the monster before returning to the original target. If no other target is present watch from a safe position for 53 seconds. -[This is a directed prescript if you find this return to the rightful owner to commence your new prescript]"
+    },
+    {   "id":73,
+        "text": "[Directed Prescript - A.M-O.] - For the duration of the hunt, when a part breaks, the monster is stunned or a wound is broken swap to the next weapon in line from left to right, begin with your current weapon. Bow, Light Bowgun, Insect Glaive, Charge Blade, Hammer, Heavy Bowgun, Greatsword, Sword and Shield, Lance, Dual Blades, Switch Axe, Hunting Horn, Long Sword, Gunlance. -[This is a directed prescript if you find this return to the rightful owner to commence your new prescript]"},
+    {
+        "id": 74,
+        "text": "[Directed Prescript - A.G.] - S rank a song on Quaver before commencing the hunt. Each time you fail the song you must describe a random character from a video game, your allies must guess correctly and then you must try the song again. -[This is a directed prescript if you find this return to the rightful owner to commence your new prescript]"
+    },
+    {
+        "id": 75,
+        "text": "[Directed Prescript - J.D.] - You shall see no evil and hear no evil. For the duration of the hunt you must play on the lowest brightness and volume that you can still percieve. -[This is a directed prescript if you find this return to the rightful owner to commence your new prescript]"
+    },
+    {
+        "id": 76,
+        "text": "[Directed Prescript - A.M-O.] - 176 seconds after the hunt starts, change your games language to korean and change your keybinds. You are not allowed to move until every keybind has been changed. -[This is a directed prescript if you find this return to the rightful owner to commence your new prescript]"
+    },{
+        "id": 77,
+        "text": "[Directed Prescript - A.G.] - After the first part gets broken or the tail gets cut, immediately go to the highest point on the map and grill a perfect steak. -[This is a directed prescript if you find this return to the rightful owner to commence your new prescript]]"
     }
-    
+
 ]
