@@ -198,7 +198,8 @@
     {
         "id": 51,
         "text": "Store charge into your blade and guard, once fully stocked launch the attack into the monster on your next hunt."
-    },{
+    },
+    {
         "id": 52,
         "text": "Carry a bladed pole, use it to unleash quick and numerous cuts to your enemies from all directions."
     },
@@ -282,8 +283,10 @@
         "id": 72,
         "text": "[Directed Prescript - J.D.] - Maintain a calm demeanor to embolden your allies. any time you get angry or swear step away. if there is another monster on field to attack change targets and land a single hit on the monster before returning to the original target. If no other target is present watch from a safe position for 53 seconds. -[This is a directed prescript if you find this return to the rightful owner to commence your new prescript]"
     },
-    {   "id":73,
-        "text": "[Directed Prescript - A.M-O.] - For the duration of the hunt, when a part breaks, the monster is stunned or a wound is broken swap to the next weapon in line from left to right, begin with your current weapon. Bow, Light Bowgun, Insect Glaive, Charge Blade, Hammer, Heavy Bowgun, Greatsword, Sword and Shield, Lance, Dual Blades, Switch Axe, Hunting Horn, Long Sword, Gunlance. -[This is a directed prescript if you find this return to the rightful owner to commence your new prescript]"},
+    {
+        "id": 73,
+        "text": "[Directed Prescript - A.M-O.] - For the duration of the hunt, when a part breaks, the monster is stunned or a wound is broken swap to the next weapon in line from left to right, begin with your current weapon. Bow, Light Bowgun, Insect Glaive, Charge Blade, Hammer, Heavy Bowgun, Greatsword, Sword and Shield, Lance, Dual Blades, Switch Axe, Hunting Horn, Long Sword, Gunlance. -[This is a directed prescript if you find this return to the rightful owner to commence your new prescript]"
+    },
     {
         "id": 74,
         "text": "[Directed Prescript - A.G.] - S rank a song on Quaver before commencing the hunt. Each time you fail the song you must describe a random character from a video game, your allies must guess correctly and then you must try the song again. -[This is a directed prescript if you find this return to the rightful owner to commence your new prescript]"
@@ -295,9 +298,185 @@
     {
         "id": 76,
         "text": "[Directed Prescript - A.M-O.] - 176 seconds after the hunt starts, change your games language to korean and change your keybinds. You are not allowed to move until every keybind has been changed. -[This is a directed prescript if you find this return to the rightful owner to commence your new prescript]"
-    },{
+    },
+    {
         "id": 77,
         "text": "[Directed Prescript - A.G.] - After the first part gets broken or the tail gets cut, immediately go to the highest point on the map and grill a perfect steak. -[This is a directed prescript if you find this return to the rightful owner to commence your new prescript]]"
+    },
+    {
+        "id": 78,
+        "text": "-You must wear shoes for the duration of your next hunt."
+    },
+    {
+        "id": 79,
+        "text": "-Download a game of a simple nature and complete one game of it during the next hunt. No progress can be done before the commencement of the Hunt"
+    },
+    {
+        "id": 80,
+        "text": "-Stand up for the length of your next hunt."
+    },
+    {
+        "id": 81,
+        "text": "-Show a random item from your Steam Wishlist to the proxy who goes by the title JD"
+    },
+    {
+        "id": 82,
+        "text": "-You have some rather refreshing drinks, anytime another proxy is hit take a nice long drink."
+    },
+    {
+        "id": 83,
+        "text": "-Be the first to stare down the enemy and hold there gaze dodging there first attack with ease. Failure requires no self healing after healing the first hit."
+    },
+    {
+        "id": 84,
+        "text": "-You must ride the enemy twice this hunt, failure to complete this prescript requires a hunt with another prescript active and no healing."
+    },
+    {
+        "id": 85,
+        "text": "-You must gather some sort of blood, gather it with your strikes if possible. Gather the blood of everyone and thing in sight."
+    },
+    {
+        "id": 86,
+        "text": "-Go find another chair for the duration of your hunt."
+    },
+    {
+        "id": 87,
+        "text": "-Time to stop your enemies fully, shoot your enemies full of holes with your weapon. Once out of special ammo, leave the fight. "
+    },
+    {
+        "id": 88,
+        "text": "-Something has co.... YoUrrrrrr neex..."
+    },
+    {
+        "id": 89,
+        "text": "-You are obsessed with the word fiber for the duration of the hunt only once you've spotted your query"
+    },
+    {
+        "id": 90,
+        "text": "-You can only respond with pictures until the completion of your next hunt."
+    },
+    {
+        "id": 91,
+        "text": "-You go by just your name, we know not what you have done or what you shall do. Your Name is Bari, you use a Blue Bow. Make sure you show you signature color and weapon during your hunt,"
+    },
+    {
+        "id": 92,
+        "text": "-You are the Red Mist and shall slice your enemy in half with every strike vertically splitting them with every strike. Make sure to listen to your signature song during your hunt."
+    },
+    {
+        "id": 93,
+        "text": "-Successfully gaslight someone with incomplete information, complete once they believe you."
+    },
+    {
+        "id": 94,
+        "text": "-You seem to be having a good day, too bad. Act super depressed for the duration of your hunt."
+    },
+    {
+        "id": 95,
+        "text": "-You shall only use items of damage until you run out, make sure your inventory is filled to the brim."
+    },
+    {
+        "id": 96,
+        "text": "-Dodge every attack from the query even if they shan't hit you, on failure chug a healing elixir."
+    },
+    {
+        "id": 97,
+        "text": "-Act and speak as though you are the Glorious Don Quixote and pierce your enemy with your weapon, don't let others know of your prescript or be deemed a traitor to the city."
+    },
+    {
+        "id": 98,
+        "text": "-Recount an entire poem filled with despair through your quest."
+    },
+    {
+        "id": 99,
+        "text": "-Gather 3 Different Bugs before fighting your query (at least 1)"
+    },
+    {
+        "id": 100,
+        "text": "-Once spotting a creature of Dread turn and abandon your allies until one has fallen, than appear as the knight in shinning armor."
+    },
+    {
+        "id": 101,
+        "text": "-Describe every physical action you do with the name of the being you are felling in your words."
+    },
+    {
+        "id": 102,
+        "text": "-You and your allies must try to capture the next main creature of Import you happen upon."
+    },
+    {
+        "id": 103,
+        "text": "-Describe everything like your mother described to a child."
+    },
+    {
+        "id": 104,
+        "text": "-Give your allies there fair share of disappointment by taking the full brunt of a strike from your enemy."
+    },
+    {
+        "id": 105,
+        "text": "-Complete a LoLdle during the hunt then run around the monster 10 times before completing your hunt."
+    },
+    {
+        "id": 106,
+        "text": "-Drink a bottle worth of water."
+    },
+    {
+        "id": 107,
+        "text": "-Delete a game from you library, it must have the length of at least 20 gb"
+    },
+    {
+        "id": 108,
+        "text": "-Directed Prescript - J.D]  - Explore your Dreadful Crazy Side and only speak the words of a psycho. [This is a directed prescript if you find this return to the rightful owner to commence your new prescript"
+    },
+    {
+        "id": 109,
+        "text": "-Directed Prescript - A.G]  - Grab thy sword drawn near and find a piece of gaming gear once the hunt commencement has drawn near you must exact judgement on your gear (don't kill your stuff, just put the sword away)."
+    },
+    {
+        "id": 110,
+        "text": "-Directed Prescript - A M-O ]  - Show your E-Boy style and act like Kayn for your time of murder draws near."
+    },
+    {
+        "id": 111,
+        "text": "-Someone shall deliver a fake prescript to you soon, this is a fake prescript and should be ignored."
+    },
+    {
+        "id": 112,
+        "text": "-Do not go down during the hunt. Failure to complete this Prescript provides a secondary prescript to your next hunt."
+    },
+    {
+        "id": 113,
+        "text": "-Chop something off your query and carve it, this must be done swiftly after its severment."
+    },
+    {
+        "id": 114,
+        "text": "-Open Library of Ruina and Fight the rats using THE Red Mist"
+    },
+    {
+        "id": 115,
+        "text": "-Something tells me you like DoT's, use the dual blades with as much poison you can find. This prescript is optional ONLY if the creature you are hunting is IMMUNE"
+    },
+    {
+        "id": 116,
+        "text": "-You stamina is running low, take a 5 minute rest at the beginning of the hunt. Watch something while you wait, you need it."
+    },
+    {
+        "id": 117,
+        "text": "-Something is going wrong with your Display turn off your HUD for a hunt and it should fix after the hunt."
+    },
+    {
+        "id": 118,
+        "text": "-You are alone, no one shall hear your cries for help or your warning for there safety remove all forms of communication between proxies during the hunt."
+    },
+    {
+        "id": 119,
+        "text": "Receive two prescripts after your current hunt. If you receive three prescripts for your next hunt ignore the second prescript recieve."
+    },
+    {
+        "id": 120,
+        "text": "-It seems your legs had a hard time recently, why don't you take a rest a walk for the duration of the hunt."
+    },
+    {
+        "id": 121,
+        "text": "[Directed Prescript - A.M-O.] - focus on the tail as hard as you can only if your weapon can not cut tails, otherwise target the head."
     }
-
 ]
